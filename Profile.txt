@@ -4,3 +4,11 @@ Last Name: Maraganas Jr.
 Gender: Male
 Age: 20
 Contacts: 09930472155
+
+Birth of Place: Baan Km3, Butuan City
+Religion: Roman Catholic
+Father's Name: Jimmy Maraganas
+Occupation: Farmers
+Mother's Name: Sara C. Maraganas
+Occupation: Housewife
+
